@@ -1,0 +1,17 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+dist/
+
+# Backend
+target/
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.iml
+.DS_Store

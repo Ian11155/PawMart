@@ -149,16 +149,16 @@ Build these inside PawMart when their phase arrives:
 
 Goal: create the repo, structure, and basic local setup.
 
-- [ ] Create GitHub repo
-- [ ] Add `README.md`
-- [ ] Add `PROJECT_BLUEPRINT.md`
-- [ ] Add this `ROADMAP.md`
-- [ ] Add `.gitignore`
-- [ ] Add `.env.example`
-- [ ] Create `frontend/`
-- [ ] Create `backend/`
-- [ ] Create `infra/`
-- [ ] Make first clean commit
+- [x] Create GitHub repo
+- [x] Add `README.md`
+- [x] Add `PROJECT_BLUEPRINT.md`
+- [x] Add this `ROADMAP.md`
+- [x] Add `.gitignore`
+- [x] Add `.env.example`
+- [x] Create `frontend/`
+- [x] Create `backend/`
+- [x] Create `infra/`
+- [x] Make first clean commit
 
 Learning focus:
 

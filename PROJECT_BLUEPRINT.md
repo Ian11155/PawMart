@@ -895,17 +895,17 @@ Set up the repo, tooling, and basic development habits.
 
 ### Build
 
-- [ ] Create GitHub repo
-- [ ] Add `README.md`
-- [ ] Add `ROADMAP.md`
-- [ ] Add `.gitignore`
-- [ ] Add `.env.example`
-- [ ] Add `frontend/`
-- [ ] Add `backend/`
-- [ ] Add `infra/`
-- [ ] Add `docs/`
-- [ ] Add issue templates
-- [ ] Add PR template
+- [x] Create GitHub repo
+- [x] Add `README.md`
+- [x] Add `ROADMAP.md`
+- [x] Add `.gitignore`
+- [x] Add `.env.example`
+- [x] Add `frontend/`
+- [x] Add `backend/`
+- [x] Add `infra/`
+- [x] Add `docs/`
+- [x] Add issue templates
+- [x] Add PR template
 
 ### Learn
 
@@ -917,10 +917,10 @@ Set up the repo, tooling, and basic development habits.
 
 ### Done when
 
-- [ ] Repo exists
-- [ ] You can create a branch and open a PR
-- [ ] `.env` is ignored
-- [ ] `.env.example` is committed
+- [x] Repo exists
+- [x] You can create a branch and open a PR
+- [x] `.env` is ignored
+- [x] `.env.example` is committed
 - [ ] README explains how to run the project
 
 References:
